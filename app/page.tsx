@@ -34,13 +34,6 @@ const CivisActividadesRecientesFotos = dynamic(
     })),
   { loading: () => null },
 );
-const CivisSalonesHomeSection = dynamic(
-  () =>
-    import("@/components/CivisSalonesHomeSection").then((m) => ({
-      default: m.CivisSalonesHomeSection,
-    })),
-  { loading: () => null },
-);
 
 export default function HomePage() {
   const lcpSrc = CIVIS_HERO_IMAGES[0]?.src;
@@ -63,7 +56,6 @@ export default function HomePage() {
       <CivisClientesHomeSection />
       <CivisEntrenadoresHome />
       <CivisActividadesRecientesFotos />
-      <CivisSalonesHomeSection />
     </CivisPageShell>
   );
 }
